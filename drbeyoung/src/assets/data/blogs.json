@@ -1,0 +1,189 @@
+[
+    {
+        "_id": "abc123",
+        "title": "Cách chăm sóc da đúng cách mỗi sáng",
+        "slug": "cham-soc-da-moi-sang",
+        "excerpt": "Một quy trình skincare buổi sáng đúng giúp da khỏe...",
+        "content": "<p>HTML content from editor</p>",
+        "thumbnailUrl": "https://image.com/abc.jpg",
+        "tags": ["chăm sóc da", "skincare buổi sáng"],
+        "author": {
+            "name": "Dr. Linh",
+            "avatar": "https://image.com/author.jpg"
+        },
+        "createdAt": "2024-06-01T12:00:00Z"
+    },
+    {
+        "title": "Tiêu đề",
+        "slug": "tieu-de",
+        "content": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "heading",
+                    "attrs": {
+                        "level": 1
+                    },
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Đây là một vài viết"
+                        }
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "attrs": {
+                        "level": 2
+                    },
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Tiêu đề 2"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "marks": [
+                                {
+                                    "type": "bold"
+                                }
+                            ],
+                            "text": "In đậm"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "marks": [
+                                {
+                                    "type": "italic"
+                                }
+                            ],
+                            "text": "In nghiêng"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Văn bản thường"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "title": "deeemo",
+        "slug": "demo",
+        "content": "<h1>Welcome to the Tiptap Editor</h1><p>This is a sample</p>",
+        "thumbnailUrl": "https://image.com/product.jpg",
+        "tags": ["hướng dẫn", "sản phẩm mới"],
+        "author": {
+            "name": "Chuyên gia A",
+            "avatar": "https://image.com/expert.jpg"
+        },
+        "createdAt": "2024-07-15T08:30:00Z"
+    },
+    {
+        "title": "Html",
+        "slug": "demo-html",
+        "excerpt": "Hướng dẫn chi tiết cách sử dụng sản phẩm mới...",
+        "content": "<h1>Welcome to the Tiptap Editor</h1><p style=\"text-align: center\">Mọi bài viết thành công</p><p style=\"text-align: left\">Hzy </p><hr><p>Chuyện là ta có hay không</p><p style=\"text-align: right\">những người cuối cùng </p>",
+        "thumbnailUrl": "https://image.com/guide.jpg",
+        "tags": ["hướng dẫn", "sản phẩm mới"],
+        "author": {
+            "name": "Chuyên gia B",
+            "avatar": "https://image.com/expert2.jpg"
+        },
+        "createdAt": "2024-08-20T10:00:00Z"
+    },
+    {
+        "title": "Hướng dẫn sử dụng sản phẩm mới",
+        "slug": "demo-json",
+        "excerpt": "Hướng dẫn chi tiết cách sử dụng sản phẩm mới...",
+        "content": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "heading",
+                    "attrs": {
+                        "textAlign": null,
+                        "level": 1
+                    },
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Đây là test json"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "attrs": {
+                        "textAlign": null
+                    },
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is a sample content"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "attrs": {
+                        "textAlign": "right"
+                    },
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "căn phải"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "attrs": {
+                        "textAlign": "center"
+                    },
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "căn giữa "
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "attrs": {
+                        "textAlign": "center"
+                    },
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "lag thế nhỉ"
+                        }
+                    ]
+                }
+            ]
+        },
+        "thumbnailUrl": "https://image.com/guide2.jpg",
+        "tags": ["hướng dẫn", "sản phẩm mới"],
+        "author": {
+            "name": "Chuyên gia C",
+            "avatar": "https://image.com/expert3.jpg"
+        },
+        "createdAt": "2024-09-10T14:00:00Z"
+    }
+]
